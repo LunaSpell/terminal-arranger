@@ -34,7 +34,7 @@ xcode-select --install
 Clone and install from source:
 
 ```sh
-git clone https://github.com/sackzero/terminal-arranger.git
+git clone https://github.com/LunaSpell/terminal-arranger.git
 cd terminal-arranger
 ./install.sh
 ```
